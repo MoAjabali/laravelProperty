@@ -20,8 +20,20 @@
   </style>
 </head>
 
-  <body class="antialiased">
+<body class="antialiased">
+  <div class="w-100">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container container-fluid">
+        <a class="navbar-brand h1" href={{ route('properties.index') }}><span class="text-danger">laravel</span>Property</a>
+        @yield('nav')
+      </div>
+    </nav>
+  </div>
 
-    <script src="../js/bootstrap.bundle.min.js"></script>
-  </body>
+  <main class="container mt-3">
+    @yield("content")
+  </main>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
